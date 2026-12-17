@@ -27,7 +27,7 @@ You describe your invention. The app runs 6 analysis stages automatically, one a
 | Stage | Name | What It Does |
 |-------|------|-------------|
 | 1 | **Technical Intake** | Restates your idea in precise patent-ready technical language |
-| 2 | **Prior Art Search** | Searches patents, papers, products, and GitHub for existing work (uses web search) |
+| 2 | **Prior Art Search** | Searches patents, papers, products, and GitHub for existing work |
 | 3 | **Patentability Analysis** | Full §101/§102/§103/§112 analysis with common examiner concerns in this technology area |
 | 4 | **Deep Dive Analysis** | Specialized deep analysis of the invention's most patentable and riskiest elements |
 | 5 | **IP Strategy** | Filing landscape assessment, cost estimates, claim directions, potential blocking IP to discuss with counsel |

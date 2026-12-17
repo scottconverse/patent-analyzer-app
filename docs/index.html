@@ -293,6 +293,12 @@
 </head>
 <body>
 
+<div class="wide-container" style="padding-top:1.5rem">
+    <div class="callout callout-warn" style="margin-top:0">
+        <strong>This project has been superseded.</strong> Active development has moved to <a href="https://github.com/scottconverse/patentforge" style="color: var(--accent);">scottconverse/patentforge</a>, which combines local (Ollama + Gemma 4, fully offline) and cloud (Anthropic Claude API) modes in one cross-platform desktop app. This repo is preserved as historical reference and archived as of 2026-05-19. No further maintenance, security patches, or model migrations will land here.
+    </div>
+</div>
+
 <header>
     <div class="container">
         <div class="masthead">Open Source &middot; MIT + CC BY-SA 4.0 &middot; Windows Desktop &middot; v1.2.0</div>
@@ -308,7 +314,7 @@
             <p>No copy-pasting between chat windows. No manual orchestration. Just type your idea, hit <strong>Run Full Analysis</strong>, and watch the results stream in real time across all six stages.</p>
         </div>
         <div class="hero-cta">
-            <a href="https://github.com/scottconverse/patent-analyzer-app" class="btn btn-primary">Get the App on GitHub</a>
+            <a href="https://github.com/scottconverse/patent-analyzer-app" class="btn btn-primary">Get the App on GitHub (historical)</a>
             <a href="https://github.com/scottconverse/patent-analyzer-app#quick-start" class="btn btn-secondary">Quick Start Guide</a>
         </div>
     </div>
@@ -376,7 +382,7 @@
     <div class="container">
         <h2>Get Started in 4 Steps</h2>
         <ol class="steps">
-            <li><strong>Download and run</strong> &mdash; Grab <code>PatentAnalyzer.exe</code> from the GitHub releases. No installer needed &mdash; it's a single file.</li>
+            <li><strong>Download and run (historical)</strong> &mdash; Grab <code>PatentAnalyzer.exe</code> from the GitHub releases. No installer needed &mdash; it's a single file.</li>
             <li><strong>Enter your API key</strong> &mdash; On first launch, enter your Anthropic API key in the Settings tab. It's encrypted on your machine using Windows DPAPI &mdash; never stored in plaintext.</li>
             <li><strong>Describe your invention</strong> &mdash; Type or paste your invention description into the Analysis tab. The more detail, the better the results.</li>
             <li><strong>Click Run Full Analysis</strong> &mdash; Watch all six stages stream in real time. When it's done, your report is saved automatically as Markdown and styled HTML.</li>
@@ -398,7 +404,7 @@
         </div>
         <div class="callout callout-warn">
             <strong>Note on prior art search</strong>
-            The Anthropic API does not include web search. Stage 2 (Prior Art Search) generates results from the model's training data and clearly marks all references as unverified. For web-grounded prior art search, use the <a href="https://scottconverse.github.io/patent-analyzer-prompts" style="color: var(--accent);">free prompt system</a> with Claude Pro or Gemini Advanced, which have built-in web search.
+            The Anthropic API does not include web search. Stage 2 (Prior Art Search) generates results from the model's training data and clearly marks all references as unverified. For web-grounded prior art search, use the <a href="https://scottconverse.github.io/patentforge-prompts/" style="color: var(--accent);">free prompt system</a> with Claude Pro or Gemini Advanced, which have built-in web search.
         </div>
     </div>
 </section>
@@ -421,7 +427,7 @@
                 </ul>
             </div>
             <div class="comparison-card prompts">
-                <h3><a href="https://scottconverse.github.io/patent-analyzer-prompts" style="color: var(--accent);">Prompt System</a> (free)</h3>
+                <h3><a href="https://scottconverse.github.io/patentforge-prompts/" style="color: var(--accent);">Prompt System</a> (free)</h3>
                 <ul>
                     <li>Copy-paste between chat conversations</li>
                     <li>Works in any browser</li>
